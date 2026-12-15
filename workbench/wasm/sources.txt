@@ -1,0 +1,6 @@
+# Library sources compiled into the WebAssembly module (paths relative to the repo root).
+# build.sh compiles them; tools/build_page.py counts their lines for the page header.
+tensor.c
+ann.c
+json.c
+ann_hypertune.c

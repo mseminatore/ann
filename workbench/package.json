@@ -1,0 +1,14 @@
+{
+  "name": "libann-workbench",
+  "private": true,
+  "type": "module",
+  "description": "Interactive showcase for libann, compiled to WebAssembly",
+  "scripts": {
+    "build": "make page",
+    "test": "make test",
+    "test:browser": "make test-browser"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
